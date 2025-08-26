@@ -87,6 +87,14 @@ Integrate additional vector databases for broader compatibility.
 
 🚀 We warmly welcome contributions to enhance this project! Whether it's fixing bugs, adding new features, or improving documentation, your efforts will help make this project better for everyone. Let's collaborate and build something amazing together! 🌟✨
 
+## Author
+
+👤 Hasitha Reddy
+
+GitHub: [hasithaa02](https://github.com/hasithaa02)
+
+LinkedIn: [Hasitha Reddy](https://www.linkedin.com/in/hasitha-reddy-eppalapalli-ab290a230)
+
 ### License  📜
 
 This project is licensed under the Apache License. See the `LICENSE` file for more details.
